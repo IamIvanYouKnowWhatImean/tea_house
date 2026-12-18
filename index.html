@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Чайный дом «Тихая Гавань» — камерное пространство для ценителей качественного листового чая и традиционных чайных церемоний.">
+  <title>Тихая Гавань — Чайный дом и пространство тишины</title>
+  <link rel="canonical" href="https://tihaya-gavan.ru/">
+  <meta name="theme-color" content="#F9F6F0">
+
+  <!-- Open Graph (для соцсетей и мессенджеров) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Чайный дом «Тихая Гавань»">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Тихая Гавань — Чайный дом и пространство тишины">
+  <meta property="og:description" content="Камерное пространство для ценителей качественного листового чая и традиционных чайных церемоний.">
+  <meta property="og:url" content="https://tihaya-gavan.ru/">
+  <meta property="og:image" content="https://tihaya-gavan.ru/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://tihaya-gavan.ru/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Чайный дом «Тихая Гавань» — атмосфера тишины и чайной церемонии">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Тихая Гавань — Чайный дом и пространство тишины">
+  <meta name="twitter:description" content="Камерное пространство для ценителей качественного листового чая и традиционных чайных церемоний.">
+  <meta name="twitter:image" content="https://tihaya-gavan.ru/og-image.jpg">
+
+  <!-- Подключение шрифтов Google Fonts: Cormorant Garamond (антиква) и Montserrat (гротеск) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. ПЕРЕМЕННЫЕ И БАЗОВЫЕ СТИЛИ (DESIGN SYSTEM)
+       ========================================================================== */
+    :root {
+      /* Палитра */
+      --bg-main: #F9F6F0;         /* Кремовый/молочный фон */
+      --bg-card: #EFECE6;         /* Песочный/бежевый для карточек */
+      --bg-card-hover: #E6E1D8;   /* Чуть темнее при наведении */
+      --text-primary: #3A2E28;    /* Глубокий древесный коричневый */
+      --text-muted: #6E5F57;      /* Приглушенный коричневый для описаний */
+      --accent-primary: #6B7A5E;  /* Шалфейный / оливковый */
+      --accent-primary-dark: #556349;
+      --accent-secondary: #B86B4B;/* Терракотовый */
+      --accent-secondary-dark: #9E573A;
+      --border-color: #DED7CC;
+      --white: #FFFFFF;
+
+      /* Типографика */
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Размеры и отступы */
+      --container-max: 1200px;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --shadow-soft: 0 10px 30px rgba(58, 46, 40, 0.06);
+      --shadow-hover: 0 16px 40px rgba(58, 46, 40, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .section-subtitle {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-primary);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-secondary);
+      color: var(--white);
+      box-shadow: 0 6px 20px rgba(184, 107, 75, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-secondary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(184, 107, 75, 0.35);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--accent-primary);
+      color: var(--white);
+    }
+
+    /* ==========================================================================
+       2. ШАПКА И ЧИСТОЕ CSS БУРГЕР-МЕНЮ (HEADER)
+       ========================================================================== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(249, 246, 240, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-heading);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.02em;
+      z-index: 1002;
+    }
+
+    .logo svg {
+      width: 32px;
+      height: 32px;
+      color: var(--accent-primary);
+      flex-shrink: 0;
+    }
+
+    /* Чекбокс для бургер-меню.
+       Визуально скрыт, но остаётся доступным для клавиатуры
+       (Tab + Space), в отличие от display: none. */
+    .menu-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      border: 0;
+      opacity: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+    }
+
+    .burger-btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      z-index: 1002;
+    }
+
+    .burger-btn span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--text-primary);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* Мобильная навигация (по умолчанию скрыта) */
+    .nav {
+      position: fixed;
+      inset: 0;
+      height: 100dvh;
+      background-color: var(--bg-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: var(--transition);
+      z-index: 1001;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-link {
+      font-family: var(--font-heading);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--accent-secondary);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Анимация открытия меню на чистом CSS */
+    .menu-toggle:checked ~ .nav {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .menu-toggle:checked ~ .burger-btn span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle:checked ~ .burger-btn span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle:checked ~ .burger-btn span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Видимый фокус для клавиатурной навигации */
+    :focus-visible {
+      outline: 3px solid var(--accent-secondary);
+      outline-offset: 3px;
+    }
+
+    /* Когда скрытый чекбокс в фокусе — подсвечиваем видимую кнопку-бургер */
+    .menu-toggle:focus-visible ~ .burger-btn {
+      outline: 3px solid var(--accent-secondary);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    /* ==========================================================================
+    3. ГЛАВНЫЙ ЭКРАН (HERO SECTION)
+    ========================================================================== */
+    .hero {
+    position: relative;
+    padding: 80px 0 96px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(107, 122, 94, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(184, 107, 75, 0.11) 0%, transparent 45%),
+        linear-gradient(180deg, var(--bg-main) 0%, #F2EDE4 100%);
+    }
+
+    .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    align-items: center;
+    }
+
+    .hero-content {
+    max-width: 600px;
+    }
+
+    .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--accent-primary);
+    margin-bottom: 24px;
+    }
+
+    .hero-title {
+    font-size: 2.75rem;
+    line-height: 1.12;
+    margin-bottom: 20px;
+    letter-spacing: -0.01em;
+    }
+
+    .hero-title span {
+    color: var(--accent-primary);
+    font-style: italic;
+    }
+
+    .hero-text {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 36px;
+    max-width: 520px;
+    }
+
+    .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    }
+
+    .hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .hero-art-card {
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 4 / 4.4;
+    background-color: var(--bg-card);
+    border-radius: 220px 220px 24px 24px;
+    border: 1px solid var(--border-color);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+    }
+
+    .hero-art-card::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 1px dashed rgba(107, 122, 94, 0.35);
+    border-radius: 210px 210px 16px 16px;
+    pointer-events: none;
+    }
+
+    .hero-svg {
+    width: 78%;
+    height: auto;
+    color: var(--accent-primary);
+    }
+
+    .hero-caption {
+    margin-top: 16px;
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    text-align: center;
+    }
+
+    /* Адаптив для Hero-блока (из блока 8) */
+    @media (min-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    }
+
+    @media (min-width: 1024px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+    }
+    /* ==========================================================================
+    4. ЧАЙНАЯ КАРТА (MENU GRID)
+    ========================================================================== */
+    .menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    }
+
+    .tea-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+    }
+
+    .tea-card:hover {
+    transform: translateY(-6px);
+    background-color: var(--bg-card-hover);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(107, 122, 94, 0.4);
+    }
+
+    .tea-card-visual {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    }
+
+    /* Индивидуальные природные градиенты для сортов */
+    .bg-oolong-dark { background: linear-gradient(135deg, #E5DCD0 0%, #D4C5B4 100%); }
+    .bg-oolong-light { background: linear-gradient(135deg, #E2E7DA 0%, #CED8C2 100%); }
+    .bg-puerh { background: linear-gradient(135deg, #DFD3C8 0%, #C8B5A6 100%); }
+    .bg-milk { background: linear-gradient(135deg, #EFEBE1 0%, #DFD8C8 100%); }
+    .bg-white-tea { background: linear-gradient(135deg, #ECECE6 0%, #D9DDD2 100%); }
+    .bg-gaba { background: linear-gradient(135deg, #EAD9CE 0%, #D9BFB0 100%); }
+
+    .tea-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: rgba(249, 246, 240, 0.88);
+    color: var(--text-primary);
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 50px;
+    }
+
+    .tea-icon {
+    width: 84px;
+    height: 84px;
+    color: var(--text-primary);
+    opacity: 0.85;
+    transition: var(--transition);
+    }
+
+    .tea-card:hover .tea-icon {
+    transform: scale(1.08);
+    }
+
+    .tea-card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    }
+
+    .tea-title {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    }
+
+    .tea-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    flex-grow: 1;
+    }
+
+    .tea-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+        padding: 12px 0;
+        border-top: 1px solid var(--border-color);
+        border-bottom: 1px solid var(--border-color);
+        margin-bottom: 18px;
+        font-size: 0.8125rem;
+        color: var(--text-primary);
+    }
+
+    .spec-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .spec-item svg {
+        width: 15px;
+        height: 15px;
+        color: var(--accent-primary);
+    }
+
+    .tea-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .tea-volume {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+    }
+
+    .tea-price {
+        font-family: var(--font-heading);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--accent-secondary);
+    }
+
+    @media (min-width: 768px) {
+        .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+        }
+    }
+
+    @media (min-width: 1024px) {
+        .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        }
+    }
+    /* ==========================================================================
+    5. ЧАЙНЫЕ ЦЕРЕМОНИИ И АКЦИИ (CEREMONIES & PROMOS)
+    ========================================================================== */
+    .ceremonies-section {
+    background-color: #F2EDE4;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    }
+    .ceremonies-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    }
+    .promo-card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition);
+    }
+    .promo-card:hover {
+    box-shadow: var(--shadow-soft);
+    transform: translateY(-4px);
+    }
+    .promo-card--featured {
+    background-color: var(--accent-primary);
+    color: var(--white);
+    border-color: var(--accent-primary);
+    }
+    .promo-card--featured .promo-title,
+    .promo-card--featured .promo-desc,
+    .promo-card--featured .promo-meta {
+    color: var(--white);
+    }
+    .promo-card--featured .promo-desc {
+    opacity: 0.9;
+    }
+    .promo-badge {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background-color: var(--bg-card);
+    color: var(--accent-secondary);
+    margin-bottom: 18px;
+    }
+    .promo-card--featured .promo-badge {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: var(--white);
+    }
+    .promo-title {
+    font-size: 1.75rem;
+    margin-bottom: 12px;
+    }
+    .promo-desc {
+    font-size: 0.9375rem;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    }
+    .promo-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(58, 46, 40, 0.1);
+    }
+    .promo-card--featured .promo-footer {
+    border-top-color: rgba(255, 255, 255, 0.2);
+    }
+    .promo-meta {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    }
+    .promo-link {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--accent-secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    }
+    .promo-card--featured .promo-link {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    }
+    @media (min-width: 768px) {
+    .ceremonies-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    }
+    /* ==========================================================================
+    6. БОНУСНАЯ ПРОГРАММА (LOYALTY PROGRAM)
+    ========================================================================== */
+    .loyalty-box {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 36px 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .loyalty-title {
+    font-size: 2.1rem;
+    margin-bottom: 14px;
+    }
+
+    .loyalty-lead {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+    }
+
+    .loyalty-perks {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    }
+
+    .perk-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.925rem;
+    }
+
+    .perk-dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--accent-primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 0.75rem;
+    }
+
+    .loyalty-form-wrapper {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 28px 24px;
+    box-shadow: var(--shadow-soft);
+    }
+
+    .form-title {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+    }
+
+    .form-subtitle {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    }
+
+    .loyalty-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    }
+
+    .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    }
+
+    .form-label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    }
+
+    .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: var(--white);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    transition: var(--transition);
+    }
+
+    .form-input::placeholder {
+    color: #A39890;
+    }
+
+    .form-input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px rgba(107, 122, 94, 0.15);
+    }
+
+    .form-note {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+    }
+
+    @media (min-width: 768px) {
+    .loyalty-box {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 48px;
+    }
+    }
+    /* ==========================================================================
+    7. КОНТАКТЫ И ПОДВАЛ (FOOTER)
+    ========================================================================== */
+    .footer {
+    background-color: var(--text-primary);
+    color: #E6DFD5;
+    padding: 64px 0 32px;
+    }
+
+    .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 48px;
+    }
+
+    .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--bg-main);
+    margin-bottom: 16px;
+    }
+
+    .footer-logo svg {
+    width: 30px;
+    height: 30px;
+    color: #9BB089;
+    }
+
+    .footer-about {
+    font-size: 0.9rem;
+    color: #BFB5AA;
+    max-width: 340px;
+    margin-bottom: 24px;
+    }
+
+    .social-links {
+    display: flex;
+    gap: 12px;
+    }
+
+    .social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(230, 223, 213, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bg-main);
+    font-size: 0.85rem;
+    font-weight: 500;
+    }
+
+    .social-link:hover {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+    }
+
+    .footer-heading {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--bg-main);
+    margin-bottom: 18px;
+    }
+
+    .contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 0.925rem;
+    }
+
+    .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #D8CFC4;
+    }
+
+    .contact-item svg {
+    width: 18px;
+    height: 18px;
+    color: #9BB089;
+    flex-shrink: 0;
+    margin-top: 3px;
+    }
+
+    .contact-phone {
+    font-weight: 600;
+    color: var(--bg-main);
+    font-size: 1.05rem;
+    }
+
+    .contact-phone:hover {
+    color: #D99B82;
+    }
+
+    /* Стилизованная заглушка под интерактивную карту */
+    .map-placeholder {
+    width: 100%;
+    height: 220px;
+    border-radius: var(--radius-md);
+    background-color: #2E241F;
+    border: 1px solid rgba(230, 223, 213, 0.15);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    }
+
+    .map-grid-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.18;
+    pointer-events: none;
+    }
+
+    .map-pin {
+    position: relative;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--accent-secondary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 8px rgba(184, 107, 75, 0.25);
+    margin-bottom: 12px;
+    }
+
+    .map-label {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(58, 46, 40, 0.9);
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: 1px solid rgba(230, 223, 213, 0.2);
+    font-size: 0.8125rem;
+    color: var(--bg-main);
+    }
+
+    .footer-bottom {
+    padding-top: 24px;
+    border-top: 1px solid rgba(230, 223, 213, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    text-align: center;
+    font-size: 0.8125rem;
+    color: #9E9388;
+    }
+
+    /* Адаптив для подвала (из блока 8) */
+    @media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1.2fr;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    }
+    /* ==========================================================================
+    8. АДАПТИВНОСТЬ (TABLET & DESKTOP — MOBILE-FIRST)
+    ========================================================================== */
+    @media (min-width: 768px) {
+    section {
+        padding: 88px 0;
+    }
+
+    .section-title {
+        font-size: 2.75rem;
+    }
+
+    /* Десктопная навигация */
+    .burger-btn {
+        display: none;
+    }
+
+    .nav {
+        position: static;
+        height: auto;
+        background-color: transparent;
+        flex-direction: row;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 32px;
+    }
+
+    .nav-link {
+        font-family: var(--font-body);
+        font-size: 0.925rem;
+        font-weight: 500;
+    }
+
+    /* Hero */
+    .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    /* Чайная карта: 2 колонки на планшете */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
+
+    /* Церемонии: 3 колонки или сетка */
+    .ceremonies-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Бонусная программа */
+    .loyalty-box {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 48px;
+    }
+
+    /* Подвал */
+    .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1.2fr;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    }
+
+    @media (min-width: 1024px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    /* Чайная карта: 3 колонки на десктопе */
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       1. ШАПКА (HEADER) С ЧИСТЫМ CSS БУРГЕР-МЕНЮ
+       ====================================================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Тихая Гавань — на главную">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M26 6C17 6 8 11 6 22C17 24 26 15 26 6Z"/>
+          <path d="M6 26C9 21 14 16 21 11"/>
+        </svg>
+        <span>Тихая Гавань</span>
+      </a>
+
+      <!-- Чекбокс для мобильного меню (фокусируемый — работает с клавиатуры) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню" aria-controls="primary-nav" aria-expanded="false">
+      <label for="menu-toggle" class="burger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav id="primary-nav" class="nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#menu" class="nav-link">Чайная карта</a></li>
+          <li><a href="#ceremonies" class="nav-link">Церемонии и акции</a></li>
+          <li><a href="#loyalty" class="nav-link">Бонусы</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge"><span>•</span> Камерный чайный дом</div>
+          <h1 class="hero-title">Искусство <span>тишины</span> в каждой пиале</h1>
+          <p class="hero-text">Место, где городской шум остаётся за порогом. Коллекционные листовые чаи прямого сбора, мягкий свет, живая керамика и неспешные беседы в атмосфере природного покоя.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Выбрать чай</a>
+            <a href="#contacts" class="btn btn-outline">Забронировать столик</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-art-card">
+            <svg class="hero-svg" viewBox="0 0 240 220" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M105 52C105 42 115 38 115 28" opacity="0.6"/>
+              <path d="M125 46C125 36 135 32 135 22" opacity="0.8"/>
+              <path d="M142 54C142 46 150 42 150 34" opacity="0.5"/>
+              <path d="M68 118C68 90 92 76 122 76C152 76 176 90 176 118C176 150 154 172 122 172C90 172 68 150 68 118Z"/>
+              <circle cx="122" cy="68" r="6"/>
+              <path d="M96 76H148"/>
+              <path d="M68 128C48 124 38 110 34 94C32 88 38 86 42 92C48 102 56 110 68 112"/>
+              <path d="M176 102C198 102 206 118 206 132C206 146 196 156 172 156"/>
+              <path d="M110 132C118 122 128 116 138 112" stroke-width="1.5"/>
+              <path d="M124 120C124 112 132 108 136 112C132 118 126 120 124 120Z" fill="currentColor" opacity="0.25"/>
+              <path d="M156 176H204C202 192 192 200 180 200C168 200 158 192 156 176Z"/>
+              <line x1="170" y1="204" x2="190" y2="204"/>
+              <line x1="40" y1="208" x2="208" y2="208" stroke-width="2.5"/>
+            </svg>
+            <p class="hero-caption">«Чай — это тишина, ставшая вкусом»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Коллекция урожая</span>
+          <h2 class="section-title">Чайная карта</h2>
+          <p class="section-desc">Мы бережно храним каждый лист в глиняных банках и подаём чай в прогретой керамике ручной работы с возможностью многократного пролива.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="tea-card">
+            <div class="tea-card-visual bg-oolong-dark">
+              <span class="tea-tag">Тёмный улун</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M14 42C14 26 26 14 48 14C48 36 36 48 14 42Z"/>
+                <path d="M14 42L42 20"/>
+                <path d="M26 32L24 22M33 27L42 29"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Да Хун Пао</h3>
+              <p class="tea-desc">Легендарный «Большой Красный Халат» с гор Уишань. Глубокий, бархатистый вкус с нотами печёного ореха, карамели и лёгкого древесного дымка.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 95°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 20–30 сек (пролив)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 500 мл / 8 г</span>
+                <span class="tea-price">650 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tea-card">
+            <div class="tea-card-visual bg-oolong-light">
+              <span class="tea-tag">Светлый улун</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="32" cy="32" r="16"/>
+                <path d="M32 16C38 24 38 40 32 48C26 40 26 24 32 16Z"/>
+                <path d="M16 32C24 26 40 26 48 32"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Те Гуань Инь</h3>
+              <p class="tea-desc">Весенний сбор из уезда Аньси. Нежный, освежающий настой с ярким ароматом белой сирени, весенних трав и сладким медовым послевкусием.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 85°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 15–25 сек (пролив)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 500 мл / 8 г</span>
+                <span class="tea-price">590 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tea-card">
+            <div class="tea-card-visual bg-puerh">
+              <span class="tea-tag">Выдержанный пуэр</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <ellipse cx="32" cy="34" rx="20" ry="12"/>
+                <path d="M12 34V40C12 46.6 21 52 32 52C43 52 52 46.6 52 40V34"/>
+                <circle cx="32" cy="34" r="5"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Шу Пуэр «Дворцовый»</h3>
+              <p class="tea-desc">Густой, согревающий настой цвета тёмного янтаря. Мягкий землистый профиль с оттенками горького шоколада, чернослива и лесной коры.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 98°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 30–40 сек (пролив)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 500 мл / 10 г</span>
+                <span class="tea-price">620 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tea-card">
+            <div class="tea-card-visual bg-milk">
+              <span class="tea-tag">Классика уюта</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M16 26H48C46 42 38 48 32 48C26 48 18 42 16 26Z"/>
+                <path d="M24 18C24 14 28 14 28 10"/>
+                <path d="M36 18C36 14 40 14 40 10"/>
+                <line x1="22" y1="52" x2="42" y2="52"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Молочный Улун</h3>
+              <p class="tea-desc">Тайваньский высокогорный лист сорта Цзинь Сюань. Окутывающий сливочно-карамельный аромат, шёлковая текстура и деликатная сладость.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 85°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 2–3 мин (настой)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 600 мл / 8 г</span>
+                <span class="tea-price">540 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tea-card">
+            <div class="tea-card-visual bg-white-tea">
+              <span class="tea-tag">Белый чай</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M32 48V24"/>
+                <path d="M32 36C22 36 16 28 18 18C28 18 32 26 32 36Z"/>
+                <path d="M32 32C42 32 48 24 46 14C36 14 32 22 32 32Z"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Белый Пион (Бай Му Дань)</h3>
+              <p class="tea-desc">Нежные ворсистые почки и молодые листья из провинции Фуцзянь. Лёгкий, прозрачный настой со вкусом спелой груши, липового цвета и луговых трав.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 80°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 20–30 сек (пролив)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 500 мл / 7 г</span>
+                <span class="tea-price">610 ₽</span>
+              </div>
+            </div>
+          </article>
+          <article class="tea-card">
+            <div class="tea-card-visual bg-gaba">
+              <span class="tea-tag">Для глубокого отдыха</span>
+              <svg class="tea-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M32 14L36 26L48 30L36 34L32 46L28 34L16 30L28 26L32 14Z"/>
+                <circle cx="32" cy="30" r="20" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+            <div class="tea-card-body">
+              <h3 class="tea-title">Габа Алишань</h3>
+              <p class="tea-desc">Высокогорный чай с высоким содержанием ГАМК для снятия напряжения. Яркий ягодный букет с кислинкой шиповника, печёного яблока и мёда.</p>
+              <div class="tea-specs">
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg> 90°C</span>
+                <span class="spec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 25–35 сек (пролив)</span>
+              </div>
+              <div class="tea-footer">
+                <span class="tea-volume">Чайник 500 мл / 8 г</span>
+                <span class="tea-price">690 ₽</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ceremonies" class="ceremonies-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Практика и встречи</span>
+          <h2 class="section-title">Чайные церемонии и акции</h2>
+          <p class="section-desc">Погрузитесь в традицию Гунфу Ча вместе с чайным мастером или воспользуйтесь особыми предложениями для спокойных утренних и вечерних часов.</p>
+        </div>
+        <div class="ceremonies-grid">
+          <article class="promo-card promo-card--featured">
+            <div>
+              <span class="promo-badge">Индивидуальная практика</span>
+              <h3 class="promo-title">Церемония Гунфу Ча с мастером</h3>
+              <p class="promo-desc">Полуторачасовое путешествие в мир чайной культуры. Мастер подберёт два редких коллекционных сорта под ваше настроение, раскроет их историю и проведёт традиционное чаепитие на чабани.</p>
+            </div>
+            <div class="promo-footer">
+              <span class="promo-meta">90 мин • 2 400 ₽ за двоих</span>
+              <a href="#contacts" class="promo-link">Записаться →</a>
+            </div>
+          </article>
+          <article class="promo-card">
+            <div>
+              <span class="promo-badge">Акция • Будни</span>
+              <h3 class="promo-title">Утро в Тихой Гавани: −20%</h3>
+              <p class="promo-desc">Начните день без суеты. С понедельника по пятницу с 10:00 до 13:00 дарим скидку 20% на всю чайную карту и домашние восточные сладости.</p>
+            </div>
+            <div class="promo-footer">
+              <span class="promo-meta">Пн–Пт • 10:00–13:00</span>
+              <a href="#menu" class="promo-link">Смотреть меню →</a>
+            </div>
+          </article>
+          <article class="promo-card">
+            <div>
+              <span class="promo-badge">Спецпредложение</span>
+              <h3 class="promo-title">Дегустационный сет на двоих</h3>
+              <p class="promo-desc">Три разных чайных состояния за один вечер: бодрящий Шэн Пуэр, цветочный Те Гуань Инь и расслабляющая Габа, дополненные сухофруктами и орехами.</p>
+            </div>
+            <div class="promo-footer">
+              <span class="promo-meta">3 сорта • 1 490 ₽</span>
+              <a href="#contacts" class="promo-link">Забронировать →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="loyalty">
+      <div class="container">
+        <div class="loyalty-box">
+          <div class="loyalty-info">
+            <span class="section-subtitle">Клуб друзей чайного дома</span>
+            <h2 class="loyalty-title">Карта гостя «Тихой Гавани»</h2>
+            <p class="loyalty-lead">Мы ценим тех, кто возвращается за тишиной. Оформите электронную карту за полминуты и копите чайные баллы с первого визита.</p>
+            <ul class="loyalty-perks">
+              <li class="perk-item">
+                <span class="perk-dot">✓</span>
+                <span><strong>300 приветственных баллов</strong> сразу после регистрации в программе.</span>
+              </li>
+              <li class="perk-item">
+                <span class="perk-dot">✓</span>
+                <span><strong>Кэшбэк до 10%</strong> баллами с каждого чаепития и покупки листового чая домой.</span>
+              </li>
+              <li class="perk-item">
+                <span class="perk-dot">✓</span>
+                <span><strong>Оплата до 50% счёта</strong> накопленными баллами (1 балл = 1 рубль).</span>
+              </li>
+            </ul>
+          </div>
+          <div class="loyalty-form-wrapper">
+            <h3 class="form-title">Получить карту гостя</h3>
+            <p class="form-subtitle">Карта привязывается к вашему номеру телефона</p>
+            <form class="loyalty-form" action="#loyalty">
+              <div class="form-group">
+                <label for="guest-name" class="form-label">Ваше имя</label>
+                <input type="text" id="guest-name" name="name" class="form-input" placeholder="Например, Анна" required>
+              </div>
+              <div class="form-group">
+                <label for="guest-phone" class="form-label">Номер телефона</label>
+                <input type="tel" id="guest-phone" name="phone" class="form-input" placeholder="+7 (999) 000-00-00" required>
+              </div>
+              <button type="submit" class="btn btn-primary">Выпустить карту и забрать 300 ₽</button>
+              <p class="form-note">Нажимая на кнопку, вы соглашаетесь с правилами бонусной программы и обработкой персональных данных.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="footer-logo">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M26 6C17 6 8 11 6 22C17 24 26 15 26 6Z"/>
+              <path d="M6 26C9 21 14 16 21 11"/>
+            </svg>
+            <span>Тихая Гавань</span>
+          </a>
+          <p class="footer-about">Камерный чайный дом и магазин коллекционного листового чая. Ждём вас в гости, чтобы замедлить время за пиалой тёплого настоя.</p>
+          <div class="social-links" aria-label="Социальные сети и мессенджеры">
+            <a href="#contacts" class="social-link" aria-label="Telegram">TG</a>
+            <a href="#contacts" class="social-link" aria-label="ВКонтакте">VK</a>
+            <a href="#contacts" class="social-link" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Контакты и часы работы</h3>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Тихий переулок, д. 14, стр. 2 (вход со двора через деревянную арку)</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Ежедневно с 10:00 до 23:00</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <a href="tel:+78125553482" class="contact-phone">+7 (812) 555-34-82</a>
+                <div style="font-size: 0.8rem; color: #9E9388;">Бронирование столиков и церемоний</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Как нас найти</h3>
+          <div class="map-placeholder" role="img" aria-label="Схема проезда к чайному дому Тихая Гавань">
+            <svg class="map-grid-bg" viewBox="0 0 400 220" fill="none" stroke="#E6DFD5" stroke-width="1.5">
+              <path d="M0 40H400M0 110H400M0 175H400M70 0V220M200 0V220M310 0V220"/>
+              <path d="M0 190L400 30" stroke-width="3" stroke-dasharray="6 6"/>
+              <circle cx="200" cy="110" r="65" stroke-dasharray="4 4"/>
+            </svg>
+            <div class="map-pin">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="map-label">Тихий переулок, 14 • 5 минут от метро</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Чайный дом «Тихая Гавань». Все права защищены.</p>
+        <p>Сделано с теплом и вниманием к деталям</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Доступность мобильного меню: aria-expanded, закрытие по Esc,
+    // по клику на ссылку и по клику вне меню.
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (!toggle || !nav) return;
+
+      var links = nav.querySelectorAll('a');
+
+      function syncState() {
+        var isOpen = toggle.checked;
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        toggle.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+      }
+
+      function closeMenu() {
+        if (!toggle.checked) return;
+        toggle.checked = false;
+        syncState();
+      }
+
+      toggle.addEventListener('change', syncState);
+      syncState();
+
+      // Закрытие меню после выбора ссылки
+      links.forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+
+      // Закрытие по клавише Esc с возвратом фокуса на переключатель
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && toggle.checked) {
+          closeMenu();
+          toggle.focus();
+        }
+      });
+
+      // Закрытие по клику вне области меню
+      document.addEventListener('click', function (e) {
+        if (!toggle.checked) return;
+        if (!nav.contains(e.target) && e.target !== toggle && !e.target.closest('label[for="menu-toggle"]')) {
+          closeMenu();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
